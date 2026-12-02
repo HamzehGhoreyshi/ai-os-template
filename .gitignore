@@ -1,0 +1,19 @@
+.env
+*.key
+secrets/
+dist/
+.DS_Store
+
+# Media stays on disk, not in git (keeps the repo light).
+70_outputs/**/*.mp4
+70_outputs/**/*.mov
+70_outputs/**/*.webm
+70_outputs/**/*.wav
+70_outputs/**/*.mp3
+70_outputs/**/*.png
+70_outputs/**/*.jpg
+70_outputs/**/*.jpeg
+70_outputs/**/*.gif
+
+# Maintainer notes (local only)
+CLAUDE.local.md
